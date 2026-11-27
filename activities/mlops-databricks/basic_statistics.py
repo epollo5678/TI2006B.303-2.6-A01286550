@@ -6,6 +6,8 @@
 # MAGIC %md
 # MAGIC # Estadística básica de transacciones
 # MAGIC
+# MAGIC **Autor:** Denzel Cervantes (A01286550)
+# MAGIC
 # MAGIC **Pregunta:** ¿Cómo varían los montos de las transacciones entre canales?
 # MAGIC
 # MAGIC **Fuente de datos:** datos sintéticos del ejemplo de la actividad (200 transacciones generadas con numpy, semilla 42). No es un dataset real.
